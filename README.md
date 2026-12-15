@@ -14,7 +14,7 @@ Research Paper 14, Preprint, December 14, 2026, CC BY 4.0
 
 Passkeys remove the reusable password, but they do not remove the fake login page, the convincing AI-written lure, or the human decision made under pressure. This paper examines how AI phishing and fake login pages can still defeat the protection around a passkey, and why verification must beat convenience.
 
-The experiment uses **88,647 URLs** (**30,647 phishing** and **58,000 legitimate**) with 111 features from the [Phishing Dataset](https://github.com/GregaVrbancic/Phishing-Dataset). A logistic-regression model reached **93.20%** clean accuracy and caught **7,024 of 7,662** phishing pages in the held-out test set. When phishing pages were disguised with trusted-looking signals (a TLS/SSL certificate, SPF, and Google indexing), the same model still caught **6,811**. A Gaussian Naive Bayes baseline caught **4,762** on the clean test set.
+The experiment uses **88,647 URLs** (**30,647 phishing** and **58,000 legitimate**) with 111 features from the [Phishing Dataset](https://github.com/GregaVrbancic/Phishing-Dataset). A logistic-regression model reached **93.20%** clean accuracy and caught **7,024 of 7,662** phishing pages in the held-out test set. When phishing pages were disguised with trusted-looking signals (a TLS/SSL certificate, SPF, and Google indexing), the same model still caught **6,811**. A Gaussian Naive Bayes baseline caught **4,762**  of 7,662 phishing pages on the clean test set.
 
 ## Results
 
