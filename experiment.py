@@ -19,4 +19,4 @@ for name,model in [('logistic',make_pipeline(StandardScaler(),LogisticRegression
  for c in ['tls_ssl_certificate','domain_spf','url_google_index','domain_google_index']:
   Xf.loc[mask,c]=1
  res[name+'_trusted_disguise']=m(model,Xf,yte)
-print(json.dumps(res,indent=2)); open('/home/hatch/workspace/research_paper_14_passkey/results.json','w').write(json.dumps(res,indent=2))
+print(json.dumps(res,indent=2)); open('results.json','w').write(json.dumps(res,indent=2))
