@@ -23,6 +23,7 @@ The experiment uses **88,647 URLs** (**30,647 phishing** and **58,000 legitimate
 | Logistic regression (clean) | 93.20% | 7,024 | 7,662 |
 | Logistic regression (disguised phishing) | 92.24% | 6,811 | 7,662 |
 | Gaussian Naive Bayes (clean) | 84.15% | 4,762 | 7,662 |
+ |Gaussian Naive Bayes (disguised phishing) | 84.14% | 4,760 | 7,662  |
 
 ## Reproduce it
 
