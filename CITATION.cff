@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "The Password Is Dead, the Passkey Can Still Fail: AI Phishing, Fake Login Pages, and Why Verification Must Beat Convenience"
+authors:
+  - family-names: "Kouatonou"
+    given-names: "Adjimon"
+    orcid: "https://orcid.org/0009-0005-5500-4919"
+    affiliation: "Mercy University"
+date-released: 2026-12-14
+doi: "10.5281/zenodo.25218545"
+url: "https://doi.org/10.5281/zenodo.25218545"
+repository-code: "https://github.com/kadjimonn-cell/password-dead-passkey-can-fail"
+license: CC-BY-4.0
+keywords:
+  - passkey
+  - phishing
+  - AI fraud
+  - identity verification
+  - cybersecurity
+  - data protection
