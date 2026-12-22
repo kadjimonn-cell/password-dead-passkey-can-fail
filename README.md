@@ -4,9 +4,9 @@
 ORCID: [0009-0005-5500-4919](https://orcid.org/0009-0005-5500-4919)  
 Research Paper 14, Preprint, December 14, 2026, CC BY 4.0
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25218545.svg)](https://doi.org/10.5281/zenodo.25218545)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25428028.svg)](https://doi.org/10.5281/zenodo.25428028)
 
-**DOI:** [10.5281/zenodo.25218545](https://doi.org/10.5281/zenodo.25218545)  
+**DOI:** [10.5281/zenodo.25428028](https://doi.org/10.5281/zenodo.25428028 
 **Google Colab:** [Run the experiment](https://colab.research.google.com/drive/1cPqLL9NewETLCztIYaKj2P--qIqR9TTu)  
 **Author hub:** [kadjimonn-cell.github.io](https://kadjimonn-cell.github.io/)
 
@@ -38,7 +38,7 @@ Passkey · Phishing · AI Fraud · Identity Verification · Cybersecurity · Dat
 
 ## Citation
 
-Kouatonou, A. (2026). *The Password Is Dead, the Passkey Can Still Fail: AI Phishing, Fake Login Pages, and Why Verification Must Beat Convenience* (Research Paper 14) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.25218545
+Kouatonou, A. (2026). *The Password Is Dead, the Passkey Can Still Fail: AI Phishing, Fake Login Pages, and Why Verification Must Beat Convenience* (Research Paper 14) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.25428028
 
 ## License
 
