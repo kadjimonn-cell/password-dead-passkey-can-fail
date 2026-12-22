@@ -6,7 +6,7 @@ Research Paper 14, Preprint, December 14, 2026, CC BY 4.0
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25428028.svg)](https://doi.org/10.5281/zenodo.25428028)
 
-**DOI:** [10.5281/zenodo.25428028](https://doi.org/10.5281/zenodo.25428028 
+**DOI:** [10.5281/zenodo.25428028](https://doi.org/10.5281/zenodo.25428028 )
 **Google Colab:** [Run the experiment](https://colab.research.google.com/drive/1cPqLL9NewETLCztIYaKj2P--qIqR9TTu)  
 **Author hub:** [kadjimonn-cell.github.io](https://kadjimonn-cell.github.io/)
 
